@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martín García · Paid Media &amp; Technical Growth Specialist</title>
+<meta name="description" content="Martín García: Paid Media & Technical Growth Specialist (7+ years, Meta/Google/YouTube, server-side CAPI/GA4, SQL, CRM APIs, React/Python). Remote from Quito, Ecuador (UTC-5 / EST).">
+<style>
+  :root {
+    --bg: #fafafa;
+    --surface: #ffffff;
+    --ink: #111827;
+    --muted: #4b5563;
+    --subtle: #6b7280;
+    --border: #e5e7eb;
+    --accent: #1d4ed8;
+    --accent-bg: #eff6ff;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 48px 24px 72px;
+  }
+  header {
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--border);
+  }
+  .eyebrow {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  h1 {
+    font-size: 36px;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    margin: 0 0 8px 0;
+  }
+  .meta {
+    color: var(--subtle);
+    font-size: 15px;
+    margin: 0 0 18px 0;
+  }
+  .intro {
+    font-size: 17px;
+    color: #1f2937;
+    max-width: 740px;
+    margin: 0 0 24px 0;
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    transition: border-color 0.15s ease, background 0.15s ease;
+  }
+  .btn:hover {
+    text-decoration: none;
+    border-color: #9ca3af;
+    background: #f3f4f6;
+  }
+  .btn-primary {
+    background: var(--ink);
+    color: #ffffff;
+    border-color: var(--ink);
+  }
+  .btn-primary:hover {
+    background: #1f2937;
+    border-color: #1f2937;
+    color: #ffffff;
+  }
+  .metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin: 32px 0 40px;
+  }
+  .metric {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 16px 14px;
+  }
+  .metric-val {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink);
+    line-height: 1.2;
+  }
+  .metric-lbl {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 4px;
+    line-height: 1.35;
+  }
+  section {
+    margin-top: 44px;
+  }
+  h2 {
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--subtle);
+    margin: 0 0 18px 0;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+  }
+  .card-tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--accent);
+    background: var(--accent-bg);
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+  }
+  .card h3 {
+    font-size: 17px;
+    line-height: 1.3;
+    margin: 0 0 8px 0;
+    color: var(--ink);
+  }
+  .card p {
+    font-size: 14.5px;
+    color: var(--muted);
+    margin: 0 0 10px 0;
+  }
+  .card p:last-child { margin-bottom: 0; }
+  .result {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink);
+    padding-top: 8px;
+    border-top: 1px dashed var(--border);
+  }
+  .proj-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+  .proj {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 18px;
+  }
+  .proj-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .proj-name {
+    font-weight: 700;
+    font-size: 15.5px;
+    color: var(--ink);
+  }
+  .proj-link {
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .proj p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .stack-rows {
+    display: grid;
+    gap: 10px;
+  }
+  .stack-row {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 14.5px;
+    color: var(--muted);
+  }
+  .stack-row strong {
+    color: var(--ink);
+    display: inline-block;
+    min-width: 195px;
+  }
+  .edu-list {
+    margin: 0;
+    padding-left: 18px;
+    color: var(--muted);
+    font-size: 15px;
+  }
+  .edu-list li { margin-bottom: 6px; }
+  .edu-list strong { color: var(--ink); }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    font-size: 14px;
+    color: var(--subtle);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  @media (max-width: 720px) {
+    .metrics { grid-template-columns: repeat(2, 1fr); }
+    .grid, .proj-list { grid-template-columns: 1fr; }
+    .stack-row strong { display: block; margin-bottom: 2px; }
+    h1 { font-size: 30px; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="eyebrow">Paid Media &amp; Technical Growth</div>
+      <h1>Martín García</h1>
+      <p class="meta">Quito, Ecuador · Remote (UTC-5 / US Eastern) · Spanish (Native) &amp; English (C1)</p>
+      <p class="intro">
+        7+ years running Meta, Google, and YouTube ads across 40+ accounts ($100K+/year managed spend).
+        I also build my own server-side tracking (CAPI, GA4, GTM), SQL dashboards, CRM API integrations,
+        and internal ad-ops tools so attribution is measured instead of guessed.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="./cv/Martin_Garcia_Resume.pdf" target="_blank" rel="noopener">Download Resume (PDF)</a>
+        <a class="btn" href="./cv/Martin_Garcia_GrowthTech_Resume.pdf" target="_blank" rel="noopener">Technical Growth CV (PDF)</a>
+        <a class="btn" href="https://github.com/Inova117" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/martin-garcia-iz" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="mailto:117mgd@gmail.com">117mgd@gmail.com</a>
+      </div>
+    </header>
+
+    <div class="metrics" aria-label="Verified results">
+      <div class="metric">
+        <div class="metric-val">7.5x ROAS</div>
+        <div class="metric-lbl">E-commerce scaled 3x ($15K to $45K/mo) in 4 months on Meta Ads</div>
+      </div>
+      <div class="metric">
+        <div class="metric-val">+50% CVR</div>
+        <div class="metric-lbl">Average funnel conversion lift (+20-30% revenue) across 40+ accounts</div>
+      </div>
+      <div class="metric">
+        <div class="metric-val">-60% Speed</div>
+        <div class="metric-lbl">Faster lead response by wiring paid campaigns to CRM via REST API</div>
+      </div>
+      <div class="metric">
+        <div class="metric-val">30-40% Signal</div>
+        <div class="metric-lbl">Post-iOS14 attribution recovered via server-side CAPI &amp; GA4</div>
+      </div>
+    </div>
+
+    <section id="cases">
+      <h2>Selected Case Studies</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="card-tag">Meta Ads · E-Commerce · CAPI</span>
+          <h3>Scaling a D2C Brand 3x in 4 Months</h3>
+          <p>Rebuilt campaign structure (CBO/ABO pacing, structured creative testing, landing-page iteration) and installed server-side Meta CAPI + GA4 tracking to fix post-iOS14 attribution.</p>
+          <div class="result">Result: $15K to $45K/month revenue on $6K/month ad spend (7.5x ROAS) + 30-40% signal recovered.</div>
+        </article>
+
+        <article class="card">
+          <span class="card-tag">Paid Leads · CRM API · Turnaround</span>
+          <h3>Fixing Lead-to-Sales Pipeline Leakage</h3>
+          <p>Wired Celicana's paid lead-gen campaigns straight into their CRM via REST API. In 2026, audited 700+ Kommo CRM leads against live Meta Ads spend for a private school group, catching 63% off-target demographic spend.</p>
+          <div class="result">Result: 60% faster lead response time at Celicana and tighter sales qualification across pipelines.</div>
+        </article>
+
+        <article class="card">
+          <span class="card-tag">Full-Stack · Analytics · Growth</span>
+          <h3>Café Galletti Storefront &amp; Custom Tracking</h3>
+          <p>Engineered a full-stack e-commerce storefront with integrated analytics and cleaner checkout conversion tracking to replace bloated off-the-shelf marketing tools.</p>
+          <div class="result">Result: ~$1,300/month cut in martech overhead + 100 new followers/day at $0.03/follower.</div>
+        </article>
+
+        <article class="card">
+          <span class="card-tag">Google · YouTube · High-Ticket Lead Gen</span>
+          <h3>$60K National Campaign &amp; High-Ticket Closings</h3>
+          <p>Managed $20K/month for 3 months on YouTube and Google Ads, replacing long spots with segmented micro-videos. Separately ran paid social for residential real estate and private education.</p>
+          <div class="result">Result: 7x reach lift at lower CPM/CPV; $270K in home sales (3 x $90K); +30 enrolled students in 2 months.</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="systems">
+      <h2>Technical &amp; Growth Systems Built</h2>
+      <div class="proj-list">
+        <div class="proj">
+          <div class="proj-head">
+            <span class="proj-name">Pauta (Meta Ads Studio &amp; MCP)</span>
+            <span class="proj-link" style="color: var(--subtle);">Internal Tool</span>
+          </div>
+          <p>FastAPI, React/Vite, SQLite, and Meta Marketing API v22.0 workspace automating Ad Library research, creative layout QA, paused-by-default campaign launch, and 7-day ROAS/delivery audits.</p>
+        </div>
+
+        <div class="proj">
+          <div class="proj-head">
+            <span class="proj-name">Fachi (Prospecting CRM)</span>
+            <a class="proj-link" href="https://github.com/Inova117/fachi" target="_blank" rel="noopener">GitHub &rarr;</a>
+          </div>
+          <p>React, TypeScript, and Supabase (Postgres RLS) CRM that finds SMB leads, pre-generates tailored site previews, and runs structured sales follow-up queues.</p>
+        </div>
+
+        <div class="proj">
+          <div class="proj-head">
+            <span class="proj-name">Kintsugi &amp; PatchGuard (AI Eval Harnesses)</span>
+            <a class="proj-link" href="https://github.com/Inova117/Kintsugi" target="_blank" rel="noopener">GitHub &rarr;</a>
+          </div>
+          <p>Python/JS + Playwright evaluation and automated QA loops with failure taxonomies, real browser execution checks, and deterministic SHIP/BLOCK release gates.</p>
+        </div>
+
+        <div class="proj">
+          <div class="proj-head">
+            <span class="proj-name">RestoLoyal &amp; OpenTerminal</span>
+            <a class="proj-link" href="https://github.com/Inova117/restoloyal" target="_blank" rel="noopener">GitHub &rarr;</a>
+          </div>
+          <p>Multi-tenant loyalty SaaS with 4-tier Postgres Row-Level Security, plus a 100% client-side financial and crypto analytics terminal in TypeScript.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack">
+      <h2>Core Stack</h2>
+      <div class="stack-rows">
+        <div class="stack-row"><strong>Paid Media</strong> Meta Ads Manager (CBO/ABO/Advantage+), Google Ads (Search/Shopping/PMax), YouTube Ads, TikTok Ads, Meta Marketing API v22, Creative Testing, ROAS/CAC/MER</div>
+        <div class="stack-row"><strong>Analytics &amp; Tracking</strong> Meta Conversion API (CAPI), Server-Side GTM, Google Analytics 4 (GA4), Looker Studio, SQL, Multi-Touch Attribution, A/B Testing &amp; CRO</div>
+        <div class="stack-row"><strong>Marketing Ops &amp; CRM</strong> REST API CRM Integrations (Kommo, HubSpot, Custom), Lead Scoring &amp; Routing, Email Outbound &amp; Deliverability Hygiene, Webhook Automation</div>
+        <div class="stack-row"><strong>Engineering &amp; AI</strong> TypeScript, React/Vite, Python/FastAPI, PostgreSQL/Supabase (RLS), Playwright, MCP Servers &amp; LLM Workflow Automation</div>
+      </div>
+    </section>
+
+    <section id="credentials">
+      <h2>Education &amp; Certifications</h2>
+      <ul class="edu-list">
+        <li><strong>Bachelor of Business Administration (BBA)</strong>, Universidad San Francisco de Quito (USFQ)</li>
+        <li><strong>Digital Marketing, Executive Education</strong>, Columbia Business School</li>
+        <li><strong>Certified Customer Acquisition Specialist &amp; Certified E-commerce Marketing Specialist</strong>, DigitalMarketer</li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>Martín García · Quito, Ecuador (UTC-5 / EST)</span>
+      <span><a href="mailto:117mgd@gmail.com">117mgd@gmail.com</a> · +593 98 460 9524 · <a href="https://github.com/Inova117" target="_blank" rel="noopener">github.com/Inova117</a></span>
+    </footer>
+  </div>
+</body>
+</html>
